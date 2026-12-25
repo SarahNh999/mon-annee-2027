@@ -1,0 +1,13 @@
+MON ANNÉE 2027 — INSTALLATION MOBILE (APPLICATION WEB)
+
+Cette version est indépendante de tout abonnement ChatGPT. Elle contient les programmes et leçons, ainsi que le cache hors connexion, mais aucune donnée de suivi ou sauvegarde personnelle. Le prénom n’est ajouté que dans les réglages sur l’appareil.
+
+1. Décompresser ce dossier. Il faut publier les fichiers index.html, manifest.webmanifest, sw.js, les quatre icônes PNG et .nojekyll ensemble dans le même dossier sur un hébergement HTTPS. Ne pas publier de sauvegarde JSON ni de données personnelles. Le contenu statique (programme et leçons) sera public si l’hébergement est public.
+2. Si tu as un compte GitHub gratuit et acceptes un dépôt public, crée un dépôt vide, charge les fichiers du dossier (pas le ZIP), puis ouvre Settings > Pages, choisis « Deploy from a branch », branche main, dossier / (root), et enregistre. Attends que l’adresse HTTPS de GitHub Pages soit affichée. Tu peux aussi utiliser tes propres hébergements HTTPS. Aucune publication n’a été effectuée pour toi.
+3. Sur iPhone, ouvre l’adresse dans Safari. Dans « Réglages » de l’application, vérifie que le cache hors connexion est prêt. Dans Safari : Partager > Sur l’écran d’accueil > Ouvrir comme app web > Ajouter. Sur l’écran d’accueil, ouvre l’icône, laisse-la s’initialiser et vérifie que le cache est prêt. Teste ensuite en mode avion : le tableau de bord et les leçons doivent s’ouvrir. Tu n’as plus besoin de te connecter à l’hébergeur pour l’utilisation courante; les conditions de l’hébergeur peuvent changer et le système peut purger des caches.
+4. Sur ton Mac, exporte ta sauvegarde JSON depuis les réglages de ton ancien tableau de bord. Transfère-la de façon privée par AirDrop ou Fichiers et sélectionne « Restaurer » dans le tableau de bord mobile. Mac et iPhone utilisent des espaces de stockage différents : pas de synchronisation automatique. Exporte régulièrement des copies.
+5. Tu peux régler ton prénom sur ton téléphone. Les leçons et les révisions s’utilisent sans connexion. L’écoute nécessite qu’une voix anglaise locale soit disponible dans ton navigateur. Les nouvelles actualités doivent être consultées séparément.
+
+Documentation :
+https://support.apple.com/fr-fr/guide/iphone/iph42ab2f3a7/ios
+https://docs.github.com/fr/pages/getting-started-with-github-pages/creating-a-github-pages-site
